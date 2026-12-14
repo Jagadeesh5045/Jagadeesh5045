@@ -1,10 +1,4 @@
-<img src="https://i.postimg.cc/2ywBFKPj/profile.jpg" align="right" width="220" alt="Jagadeeswara Rao Padala" />
 
-# Hi there, I'm Jagadeeswara Rao Padala 👋
-
-**Data Analyst | AI Engineer · MSc Artificial Intelligence @ Aston University**
-
-I turn data into decisions: SQL, Python (pandas, NumPy) and Power BI for analysis, reporting and data quality, backed by an MSc in Artificial Intelligence (Aston University) and 2 years as a Python Developer building data pipelines and reporting workflows. My Pipeline Pulse ETL runs 17 data-quality checks in DuckDB and quarantined 503 bad rows; Churn-X, a Gradient Boosting churn model on ~5,000 synthetic telecom customers, scores test ROC-AUC 0.839 with SHAP explanations. On the AI side, my dissertation Code Sage AI is an agentic RAG code assistant, and RAG Eval Lab measures retrieval quality honestly (recall@k 0.9583, groundedness 0.9722 on a constructed adversarial set). I am seeking **Data Analyst** roles first, and AI Engineer roles, in the UK. Graduate visa from Dec 2026, no sponsorship required.
 
 <img src="https://i.postimg.cc/2ywBFKPj/profile.jpg" align="right" width="220" alt="Jagadeeswara Rao Padala" />
 
