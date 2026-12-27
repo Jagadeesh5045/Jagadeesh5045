@@ -72,8 +72,11 @@ Published on Medium, each article backed by code and verified numbers:
 
 | Article | What it covers |
 |---|---|
+| [**Ranking a Fraud Queue: Data Analytics First, Then a Model With Explanations Analysts Can Check**](https://medium.com/@padalajagadeesh578/ranking-a-fraud-queue-data-analytics-first-then-a-model-with-explanations-analysts-can-check-0d7e4d4415ad) (27 Dec 2026) | The fraud-signal-analytics flagship write-up: 12,075 raw transactions, 75 quarantined, 12,000 clean, SQL analytics on where fraud sits, a Gradient Boosting model ranking the review queue (ROC-AUC 0.8203, riskiest 10 percent surfaces 52.8 percent of fraud), plain-English alert explanations, and a briefing whose 12 claims are verified before it goes out. Code: [flagship/fraud-signal-analytics](https://github.com/Jagadeesh5045/AI-builds/tree/main/flagship/fraud-signal-analytics). |
 | [**I Built a Waiting List Analytics System, Then Made the AI Prove Every Number It Wrote**](https://medium.com/@padalajagadeesh578/i-built-a-waiting-list-analytics-system-then-made-the-ai-prove-every-number-it-wrote-e8f1aedb370b) (Nov 2026) | The care-wait-analytics flagship write-up: 6,075 raw rows in, 75 quarantined, 6,000 clean, median wait 97 days, 26.4% breach rate, breach-risk ROC-AUC 0.8516, and a generated briefing verified to 0 ungrounded numbers. |
 | [**I Built a RAG System That Cites Its Sources. The Evals Taught Me More Than the Build.**](https://medium.com/@padalajagadeesh578/title-i-built-a-rag-system-that-cites-its-sources-the-evals-taught-me-more-than-the-build-5996da7ac7c9) (Oct 2026) | RAG evaluation experiments from Code Sage AI and RAG Eval Lab, with results tables and working code. |
+
+Preprint: [**What Mean Scores Hide: Cutoffs, Rubrics and Citation Checkers in Evaluating a Code RAG Assistant**](https://zenodo.org/records/25683487) (27 Dec 2026), a repository preprint on Zenodo, not peer reviewed. DOI: [10.5281/zenodo.25683486](https://doi.org/10.5281/zenodo.25683486).
 
 ## 📊 GitHub Stats
 
